@@ -6,4 +6,13 @@ def Sum(num1, num2):
     return num1 + num2
 
 
-print(Sum(first_num, second_num))
+def Minus(num1, num2):
+    return num1 - num2
+
+
+def Multiply(num1, num2):
+    return num1 * num2
+
+
+def Divide(num1, num2):
+    return num1 / num2
